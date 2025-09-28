@@ -1,0 +1,24 @@
+{
+  "name": "guid",
+  "version": "1.0.0",
+  "description": "Generate unique identifiers",
+  "keywords": [
+    "helios",
+    "uid"
+  ],
+  "homepage": "https://github.com/moncareyws/helios-guid#readme",
+  "bugs": {
+    "url": "https://github.com/moncareyws/helios-guid/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moncareyws/helios-guid.git"
+  },
+  "license": "ISC",
+  "author": "Moncarey Web Solutions",
+  "type": "module",
+  "main": "helios-guid.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
