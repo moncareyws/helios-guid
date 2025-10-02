@@ -14,8 +14,8 @@
     "type": "git",
     "url": "git+https://github.com/moncareyws/helios-guid.git"
   },
-  "license": "ISC",
-  "author": "Moncarey Web Solutions",
+  "license": "MIT",
+  "author": "Samuel Moncarey",
   "type": "module",
   "main": "helios-guid.js",
   "scripts": {
