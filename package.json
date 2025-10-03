@@ -1,5 +1,5 @@
 {
-  "name": "guid",
+  "name": "@helios.js/guid",
   "version": "1.0.0",
   "description": "Generate unique identifiers",
   "keywords": [
